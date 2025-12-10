@@ -1,0 +1,12 @@
+{
+  "jdbcUrl": "jdbc:mysql://localhost:3306/vistora_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true",
+
+  "username": "root",
+  "password": "udaya@2002",
+  "schemas": ["vistora_db"],
+  "includeTables": ["Student","Department","Employee"],
+  "excludeTables": [],
+  "followForeignKeys": true,
+  "generateRuntimeClasses": true,
+  "outputDirectory": "generated-src"
+}
